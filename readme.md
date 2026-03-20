@@ -7,7 +7,7 @@ Computer Engineering student.
 - 🧩 Strong interest in System Design, Machine Learning, and Real-Time Applications
 
 ## Currently Exploring
-- 🏗️ Advanced Backend Architecture
+- 🏗️ Backend Architecture
 - ☁️ Cloud & Deployment (AWS / Firebase)
 - ⚡ Real-time ML Pipelines
 
